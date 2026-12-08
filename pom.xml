@@ -399,8 +399,8 @@
     </profiles>
     <distributionManagement>
         <repository>
-            <id>bluebird</id>
-            <url>https://repo.maven.bluebirdops.org/releases</url>
+            <id>pkyrd-releases</id>
+            <url>https://mvn.repo.pkyrd.eu/releases</url>
         </repository>
     </distributionManagement>
 </project>
