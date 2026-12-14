@@ -27,7 +27,7 @@ v1.0.0_es-7.6.2,es-7.10.2
 
 Tagging (and thereby releasing) can also be done for each module separately. 
 
-The build pipeline automatically publishes the artifacts to GitHub, Maven Central and Cloudsmith.
+The build pipeline automatically publishes the artifacts to GitHub and Maven Central.
 
 ## Misc.
 

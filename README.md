@@ -1,4 +1,4 @@
-[![drift-plugin-build](https://github.com/Bluebird-Community/elasticsearch-drift-plugin/actions/workflows/drift-plugin-build.yaml/badge.svg)](https://github.com/Bluebird-Community/elasticsearch-drift-plugin/actions/workflows/drift-plugin-build.yaml) [![Hosted By: Cloudsmith](https://img.shields.io/badge/OSS%20hosting%20by-cloudsmith-blue?logo=cloudsmith&style=flat-square)](https://cloudsmith.io/~bluebird/repos/common/packages/)
+[![drift-plugin-build](https://github.com/Bluebird-Community/elasticsearch-drift-plugin/actions/workflows/drift-plugin-build.yaml/badge.svg)](https://github.com/Bluebird-Community/elasticsearch-drift-plugin/actions/workflows/drift-plugin-build.yaml)
 
 # Elasticsearch Drift Plugin
 
@@ -19,36 +19,20 @@ This aggregation function behaves like a hybrid of both the `Metrics` and `Bucke
 
 ## Installation
 
+Download the RPM or Debian package for your Elasticsearch version from the [GitHub releases](https://github.com/Bluebird-Community/elasticsearch-drift-plugin/releases).
+
 ### RPM
 
-Install the package repository:
 ```bash
-curl -1sLf 'https://dl.cloudsmith.io/public/bluebird/common/setup.deb.sh' | sudo -E bash
+sudo dnf install ./elasticsearch-drift-plugin-<es-version>-<plugin-version>-<build>.noarch.rpm
 ```
-
-Install the latest package:
-```bash
-sudo dnf install elasticsearch-drift-plugin
-```
-
-> [!TIP]
-> You can install a specific version using -x.y.z, e.g. elasticsearch-drift-plugin-9.3.3
 
 ### Debian
 
-Install the package repository:
 ```bash
-curl -1sLf 'https://dl.cloudsmith.io/public/bluebird/common/setup.rpm.sh' | sudo -E bash
+sudo apt install ./elasticsearch-drift-plugin-<es-version>_<plugin-version>-<build>_all.deb
 ```
 
-Install the latest package:
-```bash
-sudo apt install elasticsearch-drift-plugin
-```
-
-> [!TIP]
-> You can install a specific version using -x.y.z, e.g. elasticsearch-drift-plugin=9.3.3
-> 
 ## Use Case
 
 We are interested in generating time series for Netflow records stored in Elasticsearch.
